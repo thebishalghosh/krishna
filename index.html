@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISKCON New Town - Kalash Abhishekh</title>
+
+    <!-- Favicon using existing logo.png -->
+    <link rel="icon" type="image/png" href="Logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-maroon shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="Logo.png" height="50" alt="ISKCON Logo" class="me-2">
+            </a>
+            <div class="ms-auto">
+                <a href="#donationForm" class="btn btn-outline-light">
+                    Offer Your Seva
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content-wrapper">
+        <!-- Hero Section -->
+        <div class="container-fluid">
+            <!-- Hero Section with Static Image -->
+            <div class="hero-banner position-relative mb-5">
+                <img src="ISKCON-Janmashtami-16-August-2025.jpg" class="img-fluid w-100 hero-image" alt="Kalash Abhishek Banner" style="height: 90vh; object-fit: cover; object-position: top;">
+                <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center text-center px-3">
+                    <div class="text-white">
+                        <h1 class="fw-bold display-5 display-md-4 display-lg-3">Kalash Abhishek Seva</h1>
+                        <p class="lead d-none d-md-block">Participate in the sacred Kalash offering on Janmashtami and receive divine blessings from Sri Krishna</p>
+                        <a href="#donationForm" class="btn btn-warning fw-semibold mt-3">Offer Your Seva</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Content for Kalash Abhishek -->
+            <div class="row align-items-center gy-4 mt-5">
+                <!-- Left Column: Description -->
+                <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                    <div class="content-card p-4 h-100">
+                        <h2 class="fw-bold text-maroon mb-3">Kalash Abhishek Seva</h2>
+                        <p>
+                            Kalash Abhishek is one of the most sacred and intimate offerings we can make to the Supreme
+                            Lord Sri Krishna on the auspicious occasion of Janmashtami. By participating in this divine
+                            ritual, you symbolically bathe the Lord with sanctified water, invoking blessings and grace
+                            in your life.
+                        </p>
+                        <p>
+                            Your Kalash, filled with devotion, will be used in the Maha-Abhishek ceremony on Janmashtami
+                            night in the temple, amidst Vedic chants, bhajans, and the spiritually surcharged atmosphere
+                            of Krishna Janma Mahotsav.
+                        </p>
+                        <p>
+                            Whether offered in person or online, your Kalash will be part of this historic divine seva
+                            performed at midnight—the exact moment of Lord Krishna’s birth.
+                        </p>
+                        <div class="bg-warning p-3 rounded text-center fw-bold">
+                            Book your Kalash today and become a part of this divine celebration. Limited Kalash Sevas
+                            available!
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Benefits -->
+                <div class="col-12 col-lg-6">
+                    <div class="content-card p-4 h-100">
+                        <h3 class="section-subtitle text-maroon mb-3 fw-bold">Why Offer Kalash Abhishek?</h3>
+                        <div class="benefits-list">
+                            <div class="benefit-item d-flex align-items-start mb-3">
+                                <div class="benefit-icon me-3 fs-2"></div>
+                                <div>
+                                    <h5 class="mb-1 text-success fw-bold">Spiritual Elevation</h5>
+                                    <p class="mb-0">Purify your heart and soul through the sacred offering of Abhishek
+                                        during Lord Krishna’s appearance.</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item d-flex align-items-start mb-3">
+                                <div class="benefit-icon me-3 fs-2"></div>
+                                <div>
+                                    <h5 class="mb-1 text-success fw-bold">Midnight Blessings</h5>
+                                    <p class="mb-0">Your Kalash is offered at midnight—the divine birth time of
+                                        Krishna—bringing auspiciousness and protection.</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item d-flex align-items-start">
+                                <div class="benefit-icon me-3 fs-2"></div>
+                                <div>
+                                    <h5 class="mb-1 text-success fw-bold">Personal Connection</h5>
+                                    <p class="mb-0">Participate in an intimate ritual, feeling personally connected with
+                                        Sri Krishna during Janmashtami.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="text-center mt-5">
+                <h2 class="fw-bold text-maroon mb-3">Join Us for Janmashtami 2025</h2>
+                <p class="mb-4">Be a part of the grand celebration at ISKCON New Town. Experience the joy, devotion, and
+                    spiritual upliftment as we celebrate the birth of Lord Krishna.</p>
+                <a href="#donationForm" class="btn btn-success btn-lg">Offer Your Seva Now</a>
+            </div>
+
+            <!-- Donation Section -->
+            <div class="container my-5">
+                <div class="section-card">
+                    <form id="donationForm" action="process_donation.php" method="POST">
+                        <div class="row gy-5">
+                            <!-- Seva Options (First on Mobile, Right on Desktop) -->
+                            <div class="col-12 col-lg-6 order-1 order-lg-2">
+                                <h3 class="fw-bold mb-4 text-maroon">Choose Your Seva</h3>
+
+                                <!-- Kalash Maha-Abhishek Seva -->
+                                <div class="seva-option mb-3 p-3 border rounded">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input seva-checkbox" type="checkbox" id="kalash_seva"
+                                            data-seva="kalash">
+                                        <label class="form-check-label fw-bold text-maroon" for="kalash_seva">
+                                            1. Kalash Maha-Abhishek Seva
+                                        </label>
+                                    </div>
+                                    <div class="amount-grid mb-2 seva-amounts" id="kalash-amounts"
+                                        style="display:none;">
+                                        <button type="button" class="amount-btn" data-seva="kalash"
+                                            data-amount="5000">₹5,000</button>
+                                        <button type="button" class="amount-btn" data-seva="kalash"
+                                            data-amount="11000">₹11,000</button>
+                                        <button type="button" class="amount-btn" data-seva="kalash"
+                                            data-amount="21000">₹21,000</button>
+                                        <button type="button" class="amount-btn" data-seva="kalash"
+                                            data-amount="51000">₹51,000</button>
+                                        <button type="button" class="amount-btn" data-seva="kalash"
+                                            data-amount="custom">Custom</button>
+                                        <input type="number" class="form-control mt-2 other-amount"
+                                            name="kalash_other_amount" placeholder="Enter amount"
+                                            style="display: none;">
+                                    </div>
+                                </div>
+
+                                <!-- Makhan Mishri Seva -->
+                                <div class="seva-option mb-3 p-3 border rounded">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input seva-checkbox" type="checkbox" id="makhan_seva"
+                                            data-seva="makhan">
+                                        <label class="form-check-label fw-bold text-maroon" for="makhan_seva">
+                                            2. Makhan Mishri Seva
+                                        </label>
+                                    </div>
+                                    <div class="amount-grid mb-2 seva-amounts" id="makhan-amounts"
+                                        style="display:none;">
+                                        <button type="button" class="amount-btn" data-seva="makhan"
+                                            data-amount="1500">₹1,500</button>
+                                        <button type="button" class="amount-btn" data-seva="makhan"
+                                            data-amount="2000">₹2,000</button>
+                                        <button type="button" class="amount-btn" data-seva="makhan"
+                                            data-amount="3000">₹3,000</button>
+                                        <button type="button" class="amount-btn" data-seva="makhan"
+                                            data-amount="5000">₹5,000</button>
+                                        <button type="button" class="amount-btn" data-seva="makhan"
+                                            data-amount="custom">Custom</button>
+                                        <input type="number" class="form-control mt-2 other-amount"
+                                            name="makhan_other_amount" placeholder="Enter amount"
+                                            style="display: none;">
+                                    </div>
+                                </div>
+
+                                <!-- Tulsi Archan Seva -->
+                                <div class="seva-option mb-3 p-3 border rounded">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input seva-checkbox" type="checkbox" id="tulsi_seva"
+                                            data-seva="tulsi">
+                                        <label class="form-check-label fw-bold text-maroon" for="tulsi_seva">
+                                            3. Tulsi Archan Seva
+                                        </label>
+                                    </div>
+                                    <div class="amount-grid mb-2 seva-amounts" id="tulsi-amounts" style="display:none;">
+                                        <button type="button" class="amount-btn" data-seva="tulsi"
+                                            data-amount="500">₹500</button>
+                                        <button type="button" class="amount-btn" data-seva="tulsi"
+                                            data-amount="750">₹750</button>
+                                        <button type="button" class="amount-btn" data-seva="tulsi"
+                                            data-amount="1000">₹1,000</button>
+                                        <button type="button" class="amount-btn" data-seva="tulsi"
+                                            data-amount="1500">₹1,500</button>
+                                        <button type="button" class="amount-btn" data-seva="tulsi"
+                                            data-amount="custom">Custom</button>
+                                        <input type="number" class="form-control mt-2 other-amount"
+                                            name="tulsi_other_amount" placeholder="Enter amount" style="display: none;">
+                                    </div>
+                                </div>
+
+                                <!-- AnnaDaan Seva -->
+                                <div class="seva-option mb-3 p-3 border rounded">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input seva-checkbox" type="checkbox" id="annadaan_seva"
+                                            data-seva="annadaan">
+                                        <label class="form-check-label fw-bold text-maroon" for="annadaan_seva">
+                                            4. AnnaDaan Seva
+                                        </label>
+                                    </div>
+                                    <div class="amount-grid mb-2 seva-amounts" id="annadaan-amounts"
+                                        style="display:none;">
+                                        <button type="button" class="amount-btn" data-seva="annadaan"
+                                            data-amount="1500">₹1,500</button>
+                                        <button type="button" class="amount-btn" data-seva="annadaan"
+                                            data-amount="2000">₹2,000</button>
+                                        <button type="button" class="amount-btn" data-seva="annadaan"
+                                            data-amount="3000">₹3,000</button>
+                                        <button type="button" class="amount-btn" data-seva="annadaan"
+                                            data-amount="5000">₹5,000</button>
+                                        <button type="button" class="amount-btn" data-seva="annadaan"
+                                            data-amount="custom">Custom</button>
+                                        <input type="number" class="form-control mt-2 other-amount"
+                                            name="annadaan_other_amount" placeholder="Enter amount"
+                                            style="display: none;">
+                                    </div>
+                                </div>
+
+                                <!-- Gau Seva -->
+                                <div class="seva-option mb-3 p-3 border rounded">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input seva-checkbox" type="checkbox" id="gau_seva"
+                                            data-seva="gau">
+                                        <label class="form-check-label fw-bold text-maroon" for="gau_seva">
+                                            5. Gau Seva
+                                        </label>
+                                    </div>
+                                    <div class="amount-grid mb-2 seva-amounts" id="gau-amounts" style="display:none;">
+                                        <button type="button" class="amount-btn" data-seva="gau"
+                                            data-amount="1500">₹1,500</button>
+                                        <button type="button" class="amount-btn" data-seva="gau"
+                                            data-amount="2000">₹2,000</button>
+                                        <button type="button" class="amount-btn" data-seva="gau"
+                                            data-amount="3000">₹3,000</button>
+                                        <button type="button" class="amount-btn" data-seva="gau"
+                                            data-amount="5000">₹5,000</button>
+                                        <button type="button" class="amount-btn" data-seva="gau"
+                                            data-amount="custom">Custom</button>
+                                        <input type="number" class="form-control mt-2 other-amount"
+                                            name="gau_other_amount" placeholder="Enter amount" style="display: none;">
+                                    </div>
+                                </div>
+
+                                <!-- Vastra-Alankar Seva -->
+                                <div class="seva-option mb-3 p-3 border rounded">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input seva-checkbox" type="checkbox" id="vastra_seva"
+                                            data-seva="vastra">
+                                        <label class="form-check-label fw-bold text-maroon" for="vastra_seva">
+                                            6. Vastra-Alankar Seva
+                                        </label>
+                                    </div>
+                                    <div class="amount-grid mb-2 seva-amounts" id="vastra-amounts"
+                                        style="display:none;">
+                                        <button type="button" class="amount-btn" data-seva="vastra"
+                                            data-amount="10000">₹10,000</button>
+                                        <button type="button" class="amount-btn" data-seva="vastra"
+                                            data-amount="21000">₹21,000</button>
+                                        <button type="button" class="amount-btn" data-seva="vastra"
+                                            data-amount="31000">₹31,000</button>
+                                        <button type="button" class="amount-btn" data-seva="vastra"
+                                            data-amount="51000">₹51,000</button>
+                                        <button type="button" class="amount-btn" data-seva="vastra"
+                                            data-amount="custom">Custom</button>
+                                        <input type="number" class="form-control mt-2 other-amount"
+                                            name="vastra_other_amount" placeholder="Enter amount"
+                                            style="display: none;">
+                                    </div>
+                                </div>
+
+                                <!-- Vishesh Naivedya Seva -->
+                                <div class="seva-option mb-3 p-3 border rounded">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input seva-checkbox" type="checkbox" id="naivedya_seva"
+                                            data-seva="naivedya">
+                                        <label class="form-check-label fw-bold text-maroon" for="naivedya_seva">
+                                            7. Vishesh Naivedya Seva
+                                        </label>
+                                    </div>
+                                    <div class="amount-grid mb-2 seva-amounts" id="naivedya-amounts"
+                                        style="display:none;">
+                                        <button type="button" class="amount-btn" data-seva="naivedya"
+                                            data-amount="2500">₹2,500</button>
+                                        <button type="button" class="amount-btn" data-seva="naivedya"
+                                            data-amount="3000">₹3,000</button>
+                                        <button type="button" class="amount-btn" data-seva="naivedya"
+                                            data-amount="4500">₹4,500</button>
+                                        <button type="button" class="amount-btn" data-seva="naivedya"
+                                            data-amount="6000">₹6,000</button>
+                                        <button type="button" class="amount-btn" data-seva="naivedya"
+                                            data-amount="custom">Custom</button>
+                                        <input type="number" class="form-control mt-2 other-amount"
+                                            name="naivedya_other_amount" placeholder="Enter amount"
+                                            style="display: none;">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Personal Details (Second on Mobile, Left on Desktop) -->
+                            <div class="col-12 col-lg-6 order-2 order-lg-1">
+                                <h3 class="fw-bold mb-4 text-maroon">Personal Details</h3>
+
+                                <div class="mb-3">
+                                    <label for="donor_name" class="form-label">Donor Name *</label>
+                                    <input type="text" id="donor_name" name="donor_name" class="form-control"
+                                        placeholder="Enter your full name" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="donor_email" class="form-label">Email ID *</label>
+                                    <input type="email" id="donor_email" name="donor_email" class="form-control"
+                                        placeholder="Enter your email" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="donor_phone" class="form-label">Mobile Number *</label>
+                                    <input type="tel" id="donor_phone" name="donor_phone" class="form-control"
+                                        placeholder="Enter your mobile number" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="donor_dob" class="form-label">Date of Birth</label>
+                                    <input type="date" id="donor_dob" name="donor_dob" class="form-control">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="donor_address" class="form-label">Address with PIN Code</label>
+                                    <textarea id="donor_address" name="donor_address" class="form-control" rows="3"
+                                        placeholder="Enter your complete address with PIN code"></textarea>
+                                </div>
+
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="receive_prasadam"
+                                            name="receive_prasadam" value="1">
+                                        <label class="form-check-label" for="receive_prasadam">
+                                            I wish to receive <em>Special Janmashtami Prasadam</em> at the above
+                                            address. (for donations Rs. 500+)
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="want_80g" name="want_80g"
+                                            value="1">
+                                        <label class="form-check-label" for="want_80g">
+                                            I want 80G certificate
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3" id="pan_section" style="display: none;">
+                                    <label for="donor_pan" class="form-label">PAN Number *</label>
+                                    <input type="text" id="donor_pan" name="donor_pan" class="form-control"
+                                        placeholder="Enter your PAN number" maxlength="10">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Total Amount and Submit (Full Width) -->
+                        <div class="row mt-4">
+                            <input type="hidden" id="razorpay_order_id" name="razorpay_order_id">
+                            <input type="hidden" id="razorpay_payment_id" name="razorpay_payment_id">
+                            <input type="hidden" id="razorpay_signature" name="razorpay_signature">
+                            <div class="col-12">
+                                <div class="total-section p-4 rounded-3 mb-4">
+                                    <div class="total-amount text-center">
+                                        <h3 class="mb-2">Total Amount</h3>
+                                        <div class="display-4 fw-bold" id="totalAmount">₹0</div>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-success w-100">Donate Now</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="container mt-5">
+            <div style="background: var(--maroon); height: 8px;"></div>
+            <div style="background: var(--gold);">
+                <div class="container py-4">
+                    <div class="row gy-4">
+                        <div class="col-12 col-md-6">
+                            <img src="Logo.png" alt="ISKCON Logo" class="img-fluid" style="max-height: 100px;">
+                            <div class="fw-bold mb-2">ISKCON New Town</div>
+                            <div>
+                                Shapoorji Bus Terminus,<br>
+                                Ekajul, Action Area III,<br>
+                                Newtown, Kolkata, West Bengal 700135
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6"
+                            style="display: flex; flex-direction: column; justify-content: end;">
+                            <div class="fw-bold mb-2">Contact</div>
+                            <div>Email: info@iskconnewtown.com</div>
+                            <div>Phone: +91-XXXXXXXXXX</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="background: var(--maroon); color: #fff; text-align: center; padding: 10px 0;">
+                Copyright 2025 - ISKCON New Town. All Rights Reserved
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const navbar = document.querySelector('.navbar');
+    if (navbar && getComputedStyle(navbar).position === 'fixed') {
+      document.body.style.paddingTop = navbar.offsetHeight + 'px';
+    }
+  });
+</script>
+
+</html>
